@@ -358,9 +358,7 @@ preferences or Qt's global allocation limit.
 
 ## License, third-party dependencies and wallpaper rights
 
-This plugin is licensed under the [MIT License](LICENSE). Its license covers
-the plugin's code and documentation, not imported wallpapers or third-party
-dependencies.
+This plugin's original code and documentation are licensed under [MITNC-1.0](LICENSE), subject to the scope stated there. Third-party dependencies and imported wallpapers are not covered.
 
 - [timewall](https://github.com/bcyran/timewall) is an external backend. The
   pinned 2.1.0 source is MIT-licensed, copyright Bazyli Cyran. The optional build
